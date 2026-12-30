@@ -1,6 +1,6 @@
 //
 //  BinarySearchTreeTests.swift
-//  SwanTree
+//  Strees
 //
 //  Copyright © 2026 SwanSuite. Licensed under the MIT License.
 //
@@ -8,7 +8,7 @@
 import Darwin
 import Dispatch
 import SwanCore
-@testable import SwanTree
+@testable import Strees
 import Testing
 
 struct BinarySearchTreeTests {

@@ -1,6 +1,6 @@
 //
 //  TrieTests.swift
-//  SwanTree
+//  Strees
 //
 //  Copyright © 2026 SwanSuite. Licensed under the MIT License.
 //
@@ -8,7 +8,7 @@
 import Dispatch
 import os
 import SwanCore
-import SwanTree
+import Strees
 import Testing
 
 struct TrieTests {

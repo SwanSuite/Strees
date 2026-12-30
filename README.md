@@ -1,10 +1,12 @@
-# SwanTree
+# Strees
+
+Binary search trees and tries for Swift.
 
 [![Swift 6](https://img.shields.io/badge/Swift-6-F49124.svg)](https://www.swift.org/)
 [![Swift Package Manager](https://img.shields.io/badge/Swift_Package_Manager-compatible-52B1F4.svg)](https://www.swift.org/documentation/package-manager/)
 [![Platforms](https://img.shields.io/badge/platforms-macOS_%7C_iOS_%7C_tvOS_%7C_watchOS-52B1F4.svg)](#requirements)
-![Repository Size](https://img.shields.io/github/repo-size/SwanSuite/SwanTree?color=lightgray)
-[![GitHub release](https://img.shields.io/github/v/release/SwanSuite/SwanTree?color=52B1F4)](https://github.com/SwanSuite/SwanTree/releases)
+![Repository Size](https://img.shields.io/github/repo-size/SwanSuite/Strees?color=lightgray)
+[![GitHub release](https://img.shields.io/github/v/release/SwanSuite/Strees?color=52B1F4)](https://github.com/SwanSuite/Strees/releases)
 
 [![Русский](https://img.shields.io/badge/Language-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-52B1F4.svg)](README.ru.md)
 
@@ -21,19 +23,19 @@ Swift 6.0 or later.
 
 ## Installation
 
-Add the package in Xcode and link the `SwanTree` product, or add this dependency to your Swift package.
+Add the package in Xcode and link the `Strees` product, or add this dependency to your Swift package.
 
 ```swift
-.package(url: "https://github.com/SwanSuite/SwanTree", from: "1.3.0")
+.package(url: "https://github.com/SwanSuite/Strees", from: "1.0.0")
 ```
 
 ## Overview
 
-SwanTree is a Swift package for ordered key-value storage in a binary search tree. It uses SwanCore for its locking types.
+Strees is a Swift package for ordered key-value storage in a binary search tree. It uses SwanCore for its locking types.
 
 ```swift
 import SwanCore
-import SwanTree
+import Strees
 
 let tree = BinarySearchTree<Int, String, RWLock>()
 tree.updateValue("ten", forKey: 10)
@@ -52,7 +54,7 @@ Use `updateValue(forKey:inserting:removeIf:)` to count active connections by roo
 
 ```swift
 import SwanCore
-import SwanTree
+import Strees
 
 let connections = BinarySearchTree<String, Int, RWLock>()
 
@@ -94,7 +96,7 @@ The optional normalization closure is applied to keys and queries. Equal normali
 ```swift
 import Foundation
 import SwanCore
-import SwanTree
+import Strees
 
 let names = Trie<String, String, RWLock>(bucketCapacity: 8) { key in
     key.folding(options: [.caseInsensitive], locale: Locale(identifier: "en_US_POSIX"))

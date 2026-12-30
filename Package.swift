@@ -3,7 +3,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "SwanTree",
+    name: "Strees",
     platforms: [
         .macOS(.v10_15),
         .iOS(.v13),
@@ -11,21 +11,21 @@ let package = Package(
         .watchOS(.v6)
     ],
     products: [
-        .library(name: "SwanTree", targets: ["SwanTree"])
+        .library(name: "Strees", targets: ["Strees"])
     ],
     dependencies: [
         .package(url: "https://github.com/SwanSuite/SwanCore", from: "1.2.0")
     ],
     targets: [
         .target(
-            name: "SwanTree",
+            name: "Strees",
             dependencies: [.product(name: "SwanCore", package: "SwanCore")],
             path: "Sources"
         ),
         .testTarget(
-            name: "SwanTreeTests",
+            name: "StreesTests",
             dependencies: [
-                "SwanTree",
+                "Strees",
                 .product(name: "SwanCore", package: "SwanCore")
             ],
             path: "Tests"

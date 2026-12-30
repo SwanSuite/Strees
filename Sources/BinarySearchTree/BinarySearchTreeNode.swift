@@ -1,6 +1,6 @@
 //
 //  BinarySearchTreeNode.swift
-//  SwanTree
+//  Strees
 //
 //  Copyright © 2026 SwanSuite. Licensed under the MIT License.
 //
